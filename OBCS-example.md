@@ -8,20 +8,18 @@ In this study, taken from the field of systems vaccinology, 28 enrolled human su
 
 The ontological representation of the influenza microarray study using OBCS shown as below.
 
-
-https://github.com/obcs/obcs/blob/master/docs/user/example/Figure3.jpg
-
+![Ontological representation of an microarray study using OBCS](https://github.com/obcs/obcs/blob/master/docs/user/example/Figure3.jpg?raw=true)
 
 All the boxes represent instances, labelled by the class they are instances of. All the relations are italicized.
 
-The ontology terms used in the Figure are listed in the [term list table](https://obcs.googlecode.com/svn/trunk/docs/user/example/Figure3%20term%20list.xlsx).
+The ontology terms used in the Figure are listed in the [term list table](https://github.com/obcs/obcs/blob/master/docs/user/example/Figure3%20term%20list.xlsx?raw=true).
 
 ### OWL Generation
 
 An OBCS subset including all the terms, relations, and axioms introduced in the use case was generated using the tool Ontodog [Ontodog](http://ontodog.hegroup.org/). Instantiating the classes in the OBCS subset, we generated an extended OWL file that contains the information of instance level transcriptional expressions of 3 genes (TNFRST17, MAPK1, and CNOT2) in the PMBCs collected from three persons at day 0, 3, and 7 after an administration of TIV. 
 
 The example OWL file including the subset of OBCS and extra terms needed for describing data and instances described above are available on:
-[https://obcs.googlecode.com/svn/trunk/docs/user/example/example_merged.owl]
+[https://github.com/obcs/obcs/blob/master/docs/user/example/example_merged.owl]
 
 The consistency of the OWL file was checked using Hermit 1.3.8.
 
