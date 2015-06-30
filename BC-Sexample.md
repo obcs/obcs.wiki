@@ -1,0 +1,30 @@
+# Introduction
+
+For users to explore and understand better about how OBCS can help biomedical data annotation and analysis, we generated an example data set using an influenza microarray study [c0fb9a5a53960a1ddc68b07177cbb0d4](http://www.ncbi.nlm.nih.gov/pubmed/21743478). 
+
+In this study, taken from the field of systems vaccinology, 28 enrolled human subjects were vaccinated with Fluarix, a trivalent inactivated influenza vaccine (TIV). At days 0 (baseline), 3 and 7 post vaccination, blood specimens were collected, from which peripheral blood mononuclear cells (PBMCs) were prepared. RNA extracts were prepared from the PBMCs and used in a transcription profiling assay that examines expression of a large number of genes using Affymetrix microarray technology. After RMA data normalization, the gene expression data from different groups (separated on the basis of time) were used for three types of statistical tests (ANOVA, S2N and SAM). Differentially expressed genes induced by vaccination were identified when all 3 analyses (ANOVA, S2N and SAM) were with p-value < 005.
+
+# Ontological representation
+
+The ontological representation of the influenza microarray study using OBCS shown as below.
+
+
+https://obcs.googlecode.com/svn/trunk/docs/user/example/Figure3.jpg
+
+
+All the boxes represent instances, labelled by the class they are instances of. All the relations are italicized.
+
+The ontology terms used in the Figure are listed in the [term list table](https://obcs.googlecode.com/svn/trunk/docs/user/example/Figure3%20term%20list.xlsx).
+
+# OWL Generation
+
+An OBCS subset including all the terms, relations, and axioms introduced in the use case was generated using the tool Ontodog [Ontodog](http://ontodog.hegroup.org/). Instantiating the classes in the OBCS subset, we generated an extended OWL file that contains the information of instance level transcriptional expressions of 3 genes (TNFRST17, MAPK1, and CNOT2) in the PMBCs collected from three persons at day 0, 3, and 7 after an administration of TIV. 
+
+The example OWL file including the subset of OBCS and extra terms needed for describing data and instances described above are available on:
+[https://obcs.googlecode.com/svn/trunk/docs/user/example/example_merged.owl]
+
+The consistency of the OWL file was checked using Hermit 1.3.8.
+
+The OWL file can be viewed using Protege 4.3.
+
+This example shows how OBCS can be used to represent full data analysis process from data collection to drawing a conclusion based on data.
