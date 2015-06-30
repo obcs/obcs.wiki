@@ -1,6 +1,6 @@
 ### Introduction
 
-For users to explore and understand better about how OBCS can help biomedical data annotation and analysis, we generated an example data set using an influenza microarray study [c0fb9a5a53960a1ddc68b07177cbb0d4](http://www.ncbi.nlm.nih.gov/pubmed/21743478). 
+For users to explore and understand better about how OBCS can help biomedical data annotation and analysis, we generated an example data set using an influenza microarray study [Ref1](http://www.ncbi.nlm.nih.gov/pubmed/21743478). 
 
 In this study, taken from the field of systems vaccinology, 28 enrolled human subjects were vaccinated with Fluarix, a trivalent inactivated influenza vaccine (TIV). At days 0 (baseline), 3 and 7 post vaccination, blood specimens were collected, from which peripheral blood mononuclear cells (PBMCs) were prepared. RNA extracts were prepared from the PBMCs and used in a transcription profiling assay that examines expression of a large number of genes using Affymetrix microarray technology. After RMA data normalization, the gene expression data from different groups (separated on the basis of time) were used for three types of statistical tests (ANOVA, S2N and SAM). Differentially expressed genes induced by vaccination were identified when all 3 analyses (ANOVA, S2N and SAM) were with p-value < 005.
 
@@ -9,7 +9,7 @@ In this study, taken from the field of systems vaccinology, 28 enrolled human su
 The ontological representation of the influenza microarray study using OBCS shown as below.
 
 
-https://obcs.googlecode.com/svn/trunk/docs/user/example/Figure3.jpg
+https://github.com/obcs/obcs/blob/master/docs/user/example/Figure3.jpg
 
 
 All the boxes represent instances, labelled by the class they are instances of. All the relations are italicized.
