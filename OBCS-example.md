@@ -1,6 +1,6 @@
 ### Introduction
 
-For users to explore and understand better about how OBCS can help biomedical data annotation and analysis, we generated an example data set using an influenza microarray study [Ref1](http://www.ncbi.nlm.nih.gov/pubmed/21743478). 
+For users to explore and understand better about how OBCS can help biomedical data annotation and analysis, we generated an example data set using an [influenza microarray study](http://www.ncbi.nlm.nih.gov/pubmed/21743478). 
 
 In this study, taken from the field of systems vaccinology, 28 enrolled human subjects were vaccinated with Fluarix, a trivalent inactivated influenza vaccine (TIV). At days 0 (baseline), 3 and 7 post vaccination, blood specimens were collected, from which peripheral blood mononuclear cells (PBMCs) were prepared. RNA extracts were prepared from the PBMCs and used in a transcription profiling assay that examines expression of a large number of genes using Affymetrix microarray technology. After RMA data normalization, the gene expression data from different groups (separated on the basis of time) were used for three types of statistical tests (ANOVA, S2N and SAM). Differentially expressed genes induced by vaccination were identified when all 3 analyses (ANOVA, S2N and SAM) were with p-value < 005.
 
@@ -19,7 +19,7 @@ The ontology terms used in the Figure are listed in the [term list table](https:
 An OBCS subset including all the terms, relations, and axioms introduced in the use case was generated using the tool Ontodog [Ontodog](http://ontodog.hegroup.org/). Instantiating the classes in the OBCS subset, we generated an extended OWL file that contains the information of instance level transcriptional expressions of 3 genes (TNFRST17, MAPK1, and CNOT2) in the PMBCs collected from three persons at day 0, 3, and 7 after an administration of TIV. 
 
 The example OWL file including the subset of OBCS and extra terms needed for describing data and instances described above are available on:
-[https://github.com/obcs/obcs/blob/master/docs/user/example/example_merged.owl]
+https://github.com/obcs/obcs/blob/master/docs/user/example/example_merged.owl
 
 The consistency of the OWL file was checked using Hermit 1.3.8.
 
